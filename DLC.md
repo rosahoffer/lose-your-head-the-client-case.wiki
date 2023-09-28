@@ -2,7 +2,7 @@
 
 Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met onze leraar Koop te bespreken. Na de briefing hebben we gezamenlijk een debriefing gehouden om ervoor te zorgen dat we alle aspecten van de opdracht goed begrepen.
 
-* **Taakverdeling**
+**Taakverdeling**
 
 - Luuk en Siem zijn verantwoordelijk voor het technische gedeelte.
 - Ralph en Rosa werken aan styling en ontwerpen.
