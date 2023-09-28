@@ -11,7 +11,7 @@ Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met
 Om deze taakverdeling te ondersteunen, hebben we gezamenlijk een [teamcanvas](https://github.com/luukbrauckmann/fdnd-s14-l1/wiki/analysis#team-canvas) ingevuld, dat online gedocumenteerd is in Luuk's wiki. Dit document biedt een overzicht van onze individuele rollen, verantwoordelijkheden en de algemene aanpak van ons team om de opdracht aan te pakken.
 
 
-## Ontwerpen
+# Ontwerpen
 
 In de ontwerpfase hebben Ralph en ik gewerkt aan het ontwerp van de **UltiTV - Commentary Tool**. Als team zijn we begonnen met het schetsen van een wireflow, die we vervolgens digitaal hebben uitgewerkt in Figma. Het ontwerpproces hebben Ralph en ik voortgezet in Figma, waarbij we nauwlettend hebben gelet op de wensen van de opdrachtgever. Je kunt het ontwerp [hier bekijken](https://www.figma.com/file/581W2voE0PnPJDwHyALyyF/UltiTV---Commentary-Tool-Design?type=design&node-id=0%3A1&mode=design&t=Cqr9wPP6aHsowCCG-1).
 
