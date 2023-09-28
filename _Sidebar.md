@@ -1,4 +1,4 @@
-# Mijn DLC
+# My DLC
 
 - [🔍 Analyseren](#analyseren)
 - [✏️ Ontwerpen](#ontwerpen)
