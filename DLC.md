@@ -1,12 +1,39 @@
-## Analyseren
-- [Subsectie 1](#)
-- [Subsectie 2](#)
-- [Subsectie 3](#)
+# Analyseren
+
+Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met onze leraar Koop te bespreken. Na de briefing hebben we gezamenlijk een debriefing gehouden om ervoor te zorgen dat we alle aspecten van de opdracht goed begrepen.
+
+## Taakverdeling
+
+- Luuk en Siem zijn verantwoordelijk voor het technische gedeelte.
+- Ralph en Rosa werken aan styling en ontwerpen.
+- Sascha fungeert als de vliegende keep, omdat hij kennis heeft van zowel technische als ontwerpaspecten.
+
+Om deze taakverdeling te ondersteunen, hebben we gezamenlijk een [teamcanvas](https://github.com/luukbrauckmann/fdnd-s14-l1/wiki/analysis#team-canvas) ingevuld, dat online gedocumenteerd is in Luuk's wiki. Dit document biedt een overzicht van onze individuele rollen, verantwoordelijkheden en de algemene aanpak van ons team om de opdracht aan te pakken.
+
 
 ## Ontwerpen
-- [Subsectie 1](#)
-- [Subsectie 2](#)
-- [Subsectie 3](#)
+
+In de ontwerpfase hebben Ralph en ik gewerkt aan het ontwerp van de **UltiTV - Commentary Tool**. Als team zijn we begonnen met het schetsen van een wireflow, die we vervolgens digitaal hebben uitgewerkt in Figma. Het ontwerpproces hebben Ralph en ik voortgezet in Figma, waarbij we nauwlettend hebben gelet op de wensen van de opdrachtgever. Je kunt het ontwerp [hier bekijken](https://www.figma.com/file/581W2voE0PnPJDwHyALyyF/UltiTV---Commentary-Tool-Design?type=design&node-id=0%3A1&mode=design&t=Cqr9wPP6aHsowCCG-1).
+
+Onze eerste focus lag op het creëren van een toernooi, waarbij we ons al snel realiseerden dat het noodzakelijk was om ook spelers en teams te kunnen aanmaken. Deze functionaliteiten hebben we vervolgens uitvoerig ontworpen. Na deze fase hebben we een stand-up gehouden met het team om de flow van het ontwerp uit te leggen. Het team was enthousiast over het design en stemde in met onze benadering. Bekijk hieronder de flow van ons ontwerp:
+
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 48 30" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/96645556-3d5c-473b-81ba-fd47076bb022">
+
+
+---
+
+Hierna hebben Ralph en ik de aandacht gericht op het uitwerken van het dashboard voor een wedstrijd. Hierbij hebben we gekeken naar het aantal spelers, de puntentelling, de teams die tegen elkaar spelen en een scoreboard. Bekijk hieronder het design van het dashboard:
+
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 28" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/72be5fca-cc95-4b59-8561-17e68274b9f2">
+
+
+---
+
+Vervolgens hebben we nagedacht over een gebruiksvriendelijke manier om punten toe te voegen. Onze opdrachtgevers deden dit alles op één scherm, maar we besloten een aparte weergave te maken. Dit maakt het eenvoudiger en sneller om punten toe te wijzen aan teams. Bekijk hieronder het design van het toevoegen van een punt:
+
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/f8cf1528-bbf3-410b-9010-f8525e04e72d">
+
+
 
 ## Bouwen
 - [Subsectie 1](#)
