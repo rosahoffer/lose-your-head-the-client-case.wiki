@@ -44,6 +44,7 @@ _Bekijk hieronder het design van het toevoegen van een punt:_
 # Bouwen
 
 **De keuze van Supabase**
+
 Voor de ontwikkeling van onze web-app hebben we eerst onderzocht op welk platform we onze data zouden ophalen. Na overleg met Justus en Joost zijn we tot de conclusie gekomen dat Supabase de beste keuze is. Ik heb advies ingewonnen bij hen om te beoordelen of het verstandig was om dit platform te gebruiken, gezien het nieuw voor ons was. Ons knelpunt was het bouwen van een realtime functie. Het voordeel van Supabase ten opzichte van Hygraph is dat Supabase deze functie al in hun platform aanbiedt. Hierdoor waren Justus en Joost het ermee eens om Supabase te gebruiken. Gelukkig heeft mijn teamgenoot Luuk ook kennis van zaken, en daarom zijn we begonnen met het gebruik van Supabase.
 
 
