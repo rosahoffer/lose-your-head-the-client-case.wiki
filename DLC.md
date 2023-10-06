@@ -10,6 +10,26 @@ Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met
 
 Om deze taakverdeling te ondersteunen, hebben we gezamenlijk een [teamcanvas](https://github.com/luukbrauckmann/fdnd-s14-l1/wiki/analysis#team-canvas) ingevuld, dat online gedocumenteerd is in Luuk's wiki. Dit document biedt een overzicht van onze individuele rollen, verantwoordelijkheden en de algemene aanpak van ons team om de opdracht aan te pakken.
 
+**Het werken en leren met mijn teamgenoten**
+
+Het ontwerpen van een web-app, vooral op het gebied van UI/UX-elementen, is een aspect waar ik veel plezier aan beleef. Mijn vermogen om een consistent ontwerp te creëren en dit aan anderen te presenteren voor feedback is iets waar ik trots op ben. Het proces van het delen van mijn werk met anderen helpt me niet alleen om mijn eigen capaciteiten te begrijpen, maar ook om het perspectief van anderen te waarderen.
+
+Hoewel ik merk dat mijn kracht ligt in het ontwerpaspect, ben ik me bewust van mijn beperkingen op het technische van frontend-ontwikkeling. Echter, dit project biedt een geweldige kans om te groeien, omdat ik samenwerk met teamleden zoals Luuk en Siem. Het feit dat zij bereid zijn om hun kennis te delen en mij te begeleiden in het fetchen en verwerken van data met Supabase is voor mij van waarde. Zo hebben ze mij uitgelegd hoe ze de data hebben opgehaald voor de pagina's waar ik mee aan het werk was. _Zie hieronder de code hiervoor:_
+
+```js
+
+import { supabase } from "$lib";
+
+export async function load() {
+  const { data } = await supabase.from('teams').select('*, country (*)');
+  return { teams: data };
+}
+
+
+```
+
+Wat het technische aspect betreft, ben ik betrokken bij het gebruik van een ander platform genaamd Supabase. Deze samenwerking biedt mij de kans om mijn vaardigheden op het technische gebied van frontend-ontwikkeling te verbeteren. Ik waardeer de mogelijkheid om te leren van mijn collega's en ben enthousiast over de vooruitgang die ik maak in mijn begrip van het fetchen en verwerken van data. Het feit dat ik met een team werk dat mijn groei ondersteunt en dat we gebruik maken van geavanceerde platforms zoals Supabase, draagt bij aan een positieve leeromgeving. Ik ben ervan overtuigd dat deze ervaringen mij niet alleen zullen helpen om mijn eigen capaciteiten verder te ontwikkelen, maar ook om mijn beperkingen te overwinnen door samen te werken en te leren van anderen in het team.
+
 
 # Ontwerpen
 
@@ -40,14 +60,6 @@ _Bekijk hieronder het design van het toevoegen van een punt:_
 
 <img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/f8cf1528-bbf3-410b-9010-f8525e04e72d">
 
-
-**Leren van mijn teamgenoten**
-
-Het ontwerpen van een web-app, vooral op het gebied van UI/UX-elementen, is een aspect waar ik veel plezier aan beleef. Mijn vermogen om een consistent ontwerp te creëren en dit aan anderen te presenteren voor feedback is iets waar ik trots op ben. Het proces van het delen van mijn werk met anderen helpt me niet alleen om mijn eigen capaciteiten te begrijpen, maar ook om het perspectief van anderen te waarderen.
-
-Hoewel ik merk dat mijn kracht ligt in het ontwerpaspect, ben ik me bewust van mijn beperkingen op het technische van frontend-ontwikkeling. Echter, dit project biedt een geweldige kans om te groeien, omdat ik samenwerk met teamleden zoals Luuk en Siem. Het feit dat zij bereid zijn om hun kennis te delen en mij te begeleiden in het fetchen en verwerken van data met Supabses is voor mij van waarde.
-
-Wat het technische aspect betreft, ben ik betrokken bij het gebruik van een ander platform genaamd Supabase. Deze samenwerking biedt mij de kans om mijn vaardigheden op het technische gebied van frontend-ontwikkeling te verbeteren. Ik waardeer de mogelijkheid om te leren van mijn collega's en ben enthousiast over de vooruitgang die ik maak in mijn begrip van het fetchen en verwerken van data. Het feit dat ik met een team werk dat mijn groei ondersteunt en dat we gebruik maken van geavanceerde platforms zoals Supabase, draagt bij aan een positieve leeromgeving. Ik ben ervan overtuigd dat deze ervaringen mij niet alleen zullen helpen om mijn eigen capaciteiten verder te ontwikkelen, maar ook om mijn beperkingen te overwinnen door samen te werken en te leren van anderen in het team.
 
 # Bouwen
 
