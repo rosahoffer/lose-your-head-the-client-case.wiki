@@ -40,7 +40,8 @@ _Bekijk hieronder het design van het toevoegen van een punt:_
 
 <img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/f8cf1528-bbf3-410b-9010-f8525e04e72d">
 
-**Het leren van teamgenoten**
+
+**Leren van mijn teamgenoten**
 
 Het ontwerpen van een web-app, vooral op het gebied van UI/UX-elementen, is een aspect waar ik veel plezier aan beleef. Mijn vermogen om een consistent ontwerp te creëren en dit aan anderen te presenteren voor feedback is iets waar ik trots op ben. Het proces van het delen van mijn werk met anderen helpt me niet alleen om mijn eigen capaciteiten te begrijpen, maar ook om het perspectief van anderen te waarderen.
 
