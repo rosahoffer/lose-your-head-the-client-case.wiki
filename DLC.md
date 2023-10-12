@@ -72,3 +72,14 @@ Voor de ontwikkeling van onze web-app hebben we eerst onderzocht op welk platfor
 
 
 # Testen
+
+**Sprint-review met de opdrachtgever**
+
+Op woensdag 11 oktober 2023 hebben mijn team en ik een sprint review gehouden met onze opdrachtgever, Milan. We begonnen de sessie door ons ontwerp te presenteren, waarbij we de logica achter het scoreboard en de "Add Point"-functionaliteit uiteenzetten. Milan toonde waardering voor het aspect van ons design en prees het feit dat we elementen van de vorige twee projecten van andere teams hebben geïntegreerd. Dit positieve feedbackpunt stimuleerde ons team.
+
+Na deze inleiding namen we Milan mee door wat we tot nu toe hadden gebouwd. Hij erkende dat we op de goede weg waren en deelde enkele opmerkingen. Terugkerend naar het ontwerp van het scoreboard en de "Add Point"-pagina, benadrukte Milan dat minimaal 25 spelers in één oogopslag zichtbaar moeten zijn, terwijl wij er op dat moment 20 hadden. Na enig beraad met Milan zijn we tot de conclusie gekomen dat een mogelijke oplossing zou kunnen zijn om een "active" status toe te voegen aan spelers die op dat moment daadwerkelijk aan het spelen zijn. Op deze manier worden deze 7 spelers geaccentueerd en bovenaan de lijst weergegeven. Hoewel dit als een "Could Have" wordt beschouwd, zijn zowel het team als Milan enthousiast over dit idee.
+
+Daarnaast hebben we een testomgeving gekregen van de huidige Commentary Tool van Milan. Dit stelt ons in staat om de "Add Point"-pagina aan te passen op basis van de bestaande versie, met een nieuw ontwerp en verbeterde functionaliteit. Milan toonde tevredenheid over de vooruitgang die we tot nu toe hebben geboekt en moedigde ons aan om op dezelfde positieve weg door te gaan. We bedankten hem hartelijk voor het waardevolle gesprek en kijken uit naar verdere samenwerking.
+
+
+
