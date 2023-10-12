@@ -67,6 +67,23 @@ _Bekijk hieronder het design van het toevoegen van een punt:_
 
 Voor de ontwikkeling van onze web-app hebben we eerst onderzocht op welk platform we onze data zouden ophalen. Na overleg met Justus en Joost zijn we tot de conclusie gekomen dat Supabase de beste keuze is. Ik heb advies ingewonnen bij hen om te beoordelen of het verstandig was om dit platform te gebruiken, gezien het nieuw voor ons was. Ons knelpunt was het bouwen van een realtime functie. Het voordeel van Supabase ten opzichte van Hygraph is dat Supabase deze functie al in hun platform aanbiedt. Hierdoor waren Justus en Joost het ermee eens om Supabase te gebruiken. Gelukkig heeft mijn teamgenoot Luuk ook kennis van zaken, en daarom zijn we begonnen met het gebruik van Supabase.
 
+**Effectieve Voortgangsbewaking en Teamcommunicatie**
+
+Gedurende onze samenwerking heb ik nauwlettend de voortgang bewaakt door onze teamleden regelmatig op de hoogte te stellen van onze activiteiten. In het onderstaande gesprek zie je dat ik zorgvuldig de aanpassingen van Sasha heb beoordeeld en positief heb gereageerd op het resultaat. Sasha deelde zijn werkzaamheden, waarop ik benadrukte dat het belangrijk was om dit gedocumenteerd in onze gezamenlijke wiki op te nemen.
+
+<img width="500" alt="image" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/81fccc93-bfee-4deb-8a93-f3292f98a795">
+
+<img width="500" alt="image" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/6cfa84a2-4507-4412-886a-60f272a4c4ce">
+
+
+Tijdens het project heb ik regelmatig geïnformeerd naar onze stand van zaken, bijvoorbeeld door te vragen hoe ver we waren met het verzamelen van data. Daarnaast heb ik mijn teamleden voorzien van zowel positieve feedback als constructieve suggesties. In dit specifieke geval heb ik Luuk laten weten dat ik zijn inzet waardeerde en dat het resultaat er goed uitzag.
+
+<img width="500" alt="image" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/8aeb5d47-6ed7-426a-a112-385c2bad0c27">
+
+<img width="500" alt="image" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/96cdf7fc-cb2b-4f5f-8d90-9a631f41b0c0">
+
+
+
 
 ## Integreren
 
