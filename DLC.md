@@ -1,4 +1,4 @@
-# Analyseren
+## Analyseren
 
 Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met onze leraar Koop te bespreken. Na de briefing hebben we gezamenlijk een debriefing gehouden om ervoor te zorgen dat we alle aspecten van de opdracht goed begrepen.
 
@@ -31,7 +31,7 @@ export async function load() {
 Wat het technische aspect betreft, ben ik betrokken bij het gebruik van een ander platform genaamd Supabase. Deze samenwerking biedt mij de kans om mijn vaardigheden op het technische gebied van frontend-ontwikkeling te verbeteren. Ik waardeer de mogelijkheid om te leren van mijn collega's en ben enthousiast over de vooruitgang die ik maak in mijn begrip van het fetchen en verwerken van data. Het feit dat ik met een team werk dat mijn groei ondersteunt en dat we gebruik maken van geavanceerde platforms zoals Supabase, draagt bij aan een positieve leeromgeving. Ik ben ervan overtuigd dat deze ervaringen mij niet alleen zullen helpen om mijn eigen capaciteiten verder te ontwikkelen, maar ook om mijn beperkingen te overwinnen door samen te werken en te leren van anderen in het team.
 
 
-# Ontwerpen
+## Ontwerpen
 
 In de ontwerpfase hebben Ralph en ik thuis gewerkt via Teams aan het ontwerp van de **UltiTV - Commentary Tool**. 
 Als team zijn we begonnen met het schetsen van een wireflow, die we vervolgens digitaal hebben uitgewerkt in Figma. Het ontwerpproces hebben Ralph en ik voortgezet in Figma, waarbij we nauwlettend hebben gelet op de wensen van de opdrachtgever. Je kunt het ontwerp [hier bekijken](https://www.figma.com/file/581W2voE0PnPJDwHyALyyF/UltiTV---Commentary-Tool-Design?type=design&node-id=0%3A1&mode=design&t=Cqr9wPP6aHsowCCG-1).
@@ -61,17 +61,17 @@ _Bekijk hieronder het design van het toevoegen van een punt:_
 <img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/rosahoffer/lose-your-head-the-client-case/assets/112861375/f8cf1528-bbf3-410b-9010-f8525e04e72d">
 
 
-# Bouwen
+## Bouwen
 
 **De keuze van Supabase**
 
 Voor de ontwikkeling van onze web-app hebben we eerst onderzocht op welk platform we onze data zouden ophalen. Na overleg met Justus en Joost zijn we tot de conclusie gekomen dat Supabase de beste keuze is. Ik heb advies ingewonnen bij hen om te beoordelen of het verstandig was om dit platform te gebruiken, gezien het nieuw voor ons was. Ons knelpunt was het bouwen van een realtime functie. Het voordeel van Supabase ten opzichte van Hygraph is dat Supabase deze functie al in hun platform aanbiedt. Hierdoor waren Justus en Joost het ermee eens om Supabase te gebruiken. Gelukkig heeft mijn teamgenoot Luuk ook kennis van zaken, en daarom zijn we begonnen met het gebruik van Supabase.
 
 
-# Integreren
+## Integreren
 
 
-# Testen
+## Testen
 
 **Sprint-review met de opdrachtgever**
 
