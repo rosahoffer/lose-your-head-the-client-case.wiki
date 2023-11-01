@@ -2,6 +2,18 @@
 
 Tijdens de analysefase hebben we als team uitgebreid overlegd om de opdracht met onze leraar Koop te bespreken. Na de briefing hebben we gezamenlijk een debriefing gehouden om ervoor te zorgen dat we alle aspecten van de opdracht goed begrepen.
 
+**Debriefing**
+
+Ulti.TV is een Ultimate Frisbee Entertainment TV Network en heeft als doel de sport ultimate frisbee aan mensen over de hele wereld te presenteren. Dit doen ze door wedstrijden en toernooien uit te zenden op hun YouTube-kanaal.
+
+Het team bestaat uit freelancers uit verschillende landen die de sport zelf hebben gespeeld of nog spelen.
+
+Ultimate Frisbee is een teamsport met drie verschillende divisies: heren, dames en gemengd. Ultimate Frisbee wordt gespeeld door twee teams van zeven spelers op een veld van 100 bij 37 meter. Aan beide zijden van het veld is een "end zone" van 18 meter diep, vergelijkbaar met American football en rugby. Het doel van het spel is om zoveel mogelijk punten te scoren.
+
+Ulti.tv wil een systeem waarin ze live wedstrijdgegevens kunnen bekijken en toevoegen en daarop kunnen reageren. Er moeten minstens twee pagina's zijn: een pagina met alle gegevens zichtbaar op het scherm en een pagina waar een andere persoon live gegevens kan toevoegen. De pagina voor het toevoegen van gegevens moet gemakkelijk te gebruiken zijn op een tablet.
+
+Voor UltiTV gaan we twee bestaande websites samenvoegen tot één. Dit betekent dat alle gegevens, inclusief statistieken per team, duidelijk moeten worden weergegeven. Achtergrondinformatie over elke individuele speler moet ook beschikbaar zijn. Bovendien moet de website voldoende kleurcontrast hebben vanwege de tijd en locatie van een wedstrijd en moet de snelst mogelijke laadtijd hebben.
+
 **Taakverdeling**
 
 - Luuk en Siem zijn verantwoordelijk voor het technische gedeelte.
